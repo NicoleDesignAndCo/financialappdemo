@@ -1,4 +1,4 @@
-Household Finance Planner — public demo
+Fairshare — public demo
 
 What's here
   index.html   The whole app with a made-up household (Jordan & Taylor). Runs in the browser only.
@@ -12,3 +12,6 @@ Deploy on Vercel (pick one)
      Accept the defaults (no build command, output directory = this folder).
   B) GitHub: put these files in a new repo, then in Vercel choose Add New → Project → import the repo.
      Framework preset: Other. No build command needed.
+
+Rebuild (from the project folder)
+  node demo/build-demo.mjs   writes demo/dist/household-finance-demo/ and demo/dist/household-finance-demo-vercel.zip
